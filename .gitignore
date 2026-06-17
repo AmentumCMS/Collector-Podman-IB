@@ -2,10 +2,7 @@
 .vagrant*
 
 # Ignore subdirectories
-!.github/
-!rabbitmq-messaging-topology-operator/
-!rabbitmq-cluster-operator/
-!rabbitmq-ib/
+[Pp]odman-[Ii][Bb]/
 
 # Ignore Files
 *.tgz
