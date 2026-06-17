@@ -1,0 +1,3 @@
+[submodule "podman-ib-source"]
+	path = podman-ib-source
+	url = https://repo1.dso.mil/dsop/opensource/containers/podman.git
